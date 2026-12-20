@@ -153,9 +153,8 @@ TaskFlow/
 
 If Code0 usage is part of the assignment, use the extension on the real project and record only activities you actually perform. A useful activity log can include: understanding the project structure, reviewing the task API, checking the Mongoose model, reviewing the React task form, and investigating a real bug. For each activity, note the date, prompt/action, suggestion reviewed, changes accepted, and how you tested the result. Do not claim that the extension was used unless you used it.
 
-## Author
 
-Add your name, course, college, and contact details here before publishing the repository.
+
 
 
 Screenshots
@@ -164,3 +163,12 @@ TaskFlow Dashboard
 
 "TaskFlow Dashboard" (Screenshots/taskflow-dashboard.png)
 
+
+
+Author
+
+Name: Anushka Adhav
+
+College: Dr. Vithalrao Vikhe Patil College of Engineering, Ahmednagar
+
+Contact: anushkaadhav05@gmail.com

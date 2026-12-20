@@ -1,0 +1,9 @@
+import mongoose from 'mongoose';
+
+export async function connectDatabase() {
+  const connectionString = process.env.MONGODB_URI;
+  if (!connectionString) throw new Error('MONGODB_URI is missing from backend/.env');
+
+  await mongoose.connect(connectionString);
+  console.log(`MongoDB connected: ${mongoose.connection.name}`);
+}

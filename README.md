@@ -157,11 +157,12 @@ If Code0 usage is part of the assignment, use the extension on the real project 
 
 
 
-Screenshots
+## Screenshots
 
-TaskFlow Dashboard
+### TaskFlow Dashboard
 
-"TaskFlow Dashboard" (Screenshots/taskflow-dashboard.png)
+![TaskFlow Dashboard](Screenshots/taskflow-dashboard.png)  
+
 
 
 
